@@ -1,3 +1,6 @@
+### Live Website Link
+https://subie-eo.github.io/portfolio_project/
+
 ### OMBONYA ELIAS Portfolio
 - This is a responsive, and interactive personal portfolio website designed to showcase web development skills and projects. The design emphasizes clarity, smooth navigation, and user experience across all device sizes.
 
