@@ -1,158 +1,160 @@
 <head>
-    <!-- title of the window/active tab of the webpage -->
+    <meta charset="UTF-8">
     <title>OMBONYA ELIAS - Home & Projects</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Latest compiled and minified CSS -->
+    <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Latest compiled JavaScript -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- internal css -->
+    <!-- Custom CSS -->
     <link rel="stylesheet" href="css/style.css" />
 </head>
 
 <body>
-    <!-- Navigation Bar (appears on top of every page for easy navigation) -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
-        <div class="container">
-            <a class="navbar-brand" href="index.html">OMBONYA ELIAS</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="about.html">About Me</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-                </ul>
+    <!-- Header & Navigation -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">OMBONYA ELIAS</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="about.html">About Me</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    </ul>
+                </div>
             </div>
-        </div>
-    </nav>
-    <!-- Hero Section -->
+        </nav>
+    </header>
+    <!-- Main Content -->
     <main class="container my-5">
-        <header class="p-5 mb-4 bg-light rounded-3">
+        <!-- Hero Section -->
+        <section class="p-5 mb-4 bg-light rounded-3">
             <div class="container-fluid py-5">
                 <h1 class="display-5 fw-bold">Hi, I'm OMBONYA ELIAS, a Web Developer.</h1>
-                <p class="col-md-8 fs-4">I am a learner learning how to build responsive and functional web experiences using HTML, CSS, and modern frameworks.</p>
-                <a href="about.html" class="btn btn-dark btn-lg mt-3">Learn More About Me
-                </a>
-            </div>
-        </header>
-        <!-- Skills Section -->
-        <section id="skills" class="py-5">
-            <h2 class="text-center mb-5">Technical Skills</h2>
-            <div class="row row-cols-1 row-cols-md-3 g-4 text-center">
-                <div class="col">
-                    <div class="card h-100 p-3">
-                        <h5>Front End Fundamentals</h5>
-                        <p>HTML, Custom CSS, and Media Queries for responsiveness.</p>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card h-100 p-3">
-                        <h5>Layout & Design</h5>
-                        <p>Basics of Flexbox and CSS Grid for visually balanced layouts.</p>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card h-100 p-3">
-                        <h5>Interactivity (JavaScript)</h5>
-                        <p>DOM manipulation for user interactions and dynamic updates.</p>
-                    </div>
-                </div>
+                <p class="col-md-8 fs-4">
+                    I build responsive and functional web experiences using HTML, CSS, and modern frameworks.
+                </p>
+                <a href="about.html" class="btn btn-dark btn-lg mt-3">Learn More About Me</a>
             </div>
         </section>
-        <section id="projects" class="projects py-5">
-            <div class="container">
-            <h2 class="text-center mb-4">My Projects</h2>
+        <!-- Skills Section -->
+        <section id="skills" class="py-5">
+            <header>
+                <h2 class="text-center mb-5">Technical Skills</h2>
+            </header>
+            <div class="row row-cols-1 row-cols-md-3 g-4 text-center">
+                <article class="col">
+                    <div class="card h-100 p-3">
+                        <h3>Front End Fundamentals</h3>
+                        <p>HTML, Custom CSS, and Media Queries for responsiveness.</p>
+                    </div>
+                </article>
+                <article class="col">
+                    <div class="card h-100 p-3">
+                        <h3>Layout & Design</h3>
+                        <p>Basics of Flexbox and CSS Grid for visually balanced layouts.</p>
+                    </div>
+                </article>
+                <article class="col">
+                    <div class="card h-100 p-3">
+                        <h3>Interactivity (JavaScript)</h3>
+                        <p>DOM manipulation for user interactions and dynamic updates.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <!-- Projects Section -->
+        <section id="projects" class="py-5">
+            <header>
+                <h2 class="text-center mb-4">My Projects</h2>
+            </header>
             <div class="row g-4 justify-content-center">
                 <!-- Project 1 -->
-                <div class="col-md-6">
-                <div class="card h-100 shadow-sm">
-                    <div class="card-body">
-                    <h5 class="card-title">Portfolio</h5>
-                    <p class="card-text">
-                        The website you’re currently viewing — built using HTML, CSS, Bootstrap, and JavaScript.
-                        It showcases my web development skills, design sense, and ability to create clean, responsive
-                        layouts with interactive DOM elements.
-                    </p>
+                <article class="col-md-6">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h3 class="card-title">Portfolio</h3>
+                            <p class="card-text">
+                                The website you're currently viewing — built using HTML, CSS, Bootstrap, and JavaScript.
+                                It showcases my web development skills and ability to create clean, responsive layouts with interactive elements.
+                            </p>
+                        </div>
                     </div>
-                </div>
-                </div>
+                </article>
                 <!-- Project 2 -->
-                <div class="col-md-6">
-                <div class="card h-100 shadow-sm">
-                    <div class="card-body">
-                    <h5 class="card-title">Smart Car Parking System</h5>
-                    <p class="card-text">
-                        A microcontroller-based IoT system that monitors parking slot availability using ultrasonic 
-                        sensors and displays the real-time status on a web dashboard. The system enhances efficiency 
-                        and reduces congestion by guiding drivers to vacant spots automatically.
-                    </p>
+                <article class="col-md-6">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h3 class="card-title">Smart Car Parking System</h3>
+                            <p class="card-text">
+                                A microcontroller-based IoT system that monitors parking slot availability and displays
+                                real-time status on a web dashboard, helping guide drivers to available spots quickly.
+                            </p>
+                        </div>
                     </div>
-                </div>
-                </div>
+                </article>
             </div>
-            <!-- Hidden section that will be toggled by the button -->
-            <div id="extra-projects" class="mt-4" style="display: none;">
+            <!-- Hidden extra projects -->
+            <aside id="extra-projects" class="mt-4" style="display: none;">
                 <div class="card shadow-sm p-3">
-                <h5 class="card-title">Additional Projects Coming Soon...</h5>
-                <p class="card-text">
-                    Stay tuned for more exciting work, including IoT prototypes, AI integrations, and
-                    data visualization projects designed to solve real-world problems efficiently.
-                </p>
+                    <h4>Additional Projects Coming Soon...</h4>
+                    <p>
+                        Stay tuned for more exciting work, including IoT prototypes, AI tools, and data visualization projects.
+                    </p>
                 </div>
-            </div>
-            </div>
+            </aside>
         </section>
         <!-- Contact Section -->
         <section id="contact" class="py-5 bg-light rounded-3">
-        <h2 class="text-center mb-4">Contact Me</h2>
-        <p class="text-center mb-4">I'm currently seeking new opportunities. Feel free to reach out!</p>
-        <div class="row justify-content-center">
-            <div class="col-md-6">
-            <!-- Contact Form -->
-            <form id="contactForm" novalidate>
-                <!-- Full Name -->
-                <div class="mb-3">
-                <label for="fName" class="form-label">Full Name:</label>
-                <input type="text" class="form-control" id="fName" name="fName" placeholder="Enter your full name" required>
-                <div class="invalid-feedback">Please enter your full name.</div>
+            <header>
+                <h2 class="text-center mb-4">Contact Me</h2>
+                <p class="text-center mb-4">I'm currently seeking new opportunities. Feel free to reach out!</p>
+            </header>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <form id="contactForm" novalidate>
+                        <!-- Full Name -->
+                        <div class="mb-3">
+                            <label for="fName" class="form-label">Full Name:</label>
+                            <input type="text" class="form-control" id="fName" name="fName" placeholder="Enter your full name" required>
+                            <div class="invalid-feedback">Please enter your full name.</div>
+                        </div>
+                        <!-- Email -->
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email Address:</label>
+                            <input type="email" class="form-control" id="email" name="email" placeholder="Enter your email address" required>
+                            <div class="invalid-feedback">Please enter a valid email address.</div>
+                        </div>
+                        <!-- Phone -->
+                        <div class="mb-3">
+                            <label for="phoneNo" class="form-label">Phone Number:</label>
+                            <input type="tel" class="form-control" id="phoneNo" name="phoneNo"
+                                   placeholder="Enter your phone number"
+                                   pattern="^(\+?254|0)?7\d{8}$" required>
+                            <div class="invalid-feedback">Please enter a valid phone number.</div>
+                        </div>
+                        <!-- Message -->
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message:</label>
+                            <textarea class="form-control" id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+                            <div class="invalid-feedback">Please write a message.</div>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                    </form>
+                    <div id="contact-message" class="text-center mt-3"></div>
                 </div>
-                <!-- Email -->
-                <div class="mb-3">
-                <label for="email" class="form-label">Email Address:</label>
-                <input type="email" class="form-control" id="email" name="email" placeholder="Enter your email address" required>
-                <div class="invalid-feedback">Please enter a valid email address.</div>
-                </div>
-                <!-- Phone Number -->
-                <div class="mb-3">
-                <label for="phoneNo" class="form-label">Phone Number:</label>
-                <input type="tel" class="form-control" id="phoneNo" name="phoneNo"
-                        placeholder="Enter your phone number"
-                        pattern="^(\+?254|0)?7\d{8}$" required>
-                <div class="invalid-feedback">Please enter a valid phone number (e.g. 07xxxxxxxx or +2547xxxxxxxx).</div>
-                </div>
-                <!-- Message -->
-                <div class="mb-3">
-                <label for="message" class="form-label">Message:</label>
-                <textarea class="form-control" id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
-                <div class="invalid-feedback">Please write a message.</div>
-                </div>
-                <!-- Submit Button -->
-                <button type="submit" class="btn btn-primary w-100">Send Message</button>
-            </form>
-            <!-- Success Message Display Area -->
-            <div id="contact-message" class="text-center mt-3"></div>
             </div>
-        </div>
         </section>
     </main>
     <!-- Footer -->
     <footer class="bg-dark text-white text-center py-3 mt-5">
         <p>&copy; 2025 OMBONYA ELIAS. Built and Managed with Passion.</p>
     </footer>
-    <!-- Bootstrap + JavaScript file -->
+    <!-- Scripts -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="script.js"></script>
 </body>
