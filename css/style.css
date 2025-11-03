@@ -1,0 +1,48 @@
+/* CONTACT FORM - COLORED ACCENT STYLE */
+
+#contact {
+    background: linear-gradient(to bottom right, #ffffff, #e8f0ff);
+}
+
+#contactForm {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-top: 4px solid #007bff; /* Accent top border */
+    transition: 0.3s ease-in-out;
+}
+/* Input Labels */
+#contactForm label {
+    font-weight: 600;
+    color: #003366;
+}
+/* Input Fields */
+#contactForm input,
+#contactForm textarea {
+    border: 1.5px solid #c7d3f7;
+    border-radius: 6px;
+    transition: 0.3s ease-in-out;
+}
+#contactForm input:focus,
+#contactForm textarea:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 6px rgba(0, 123, 255, 0.4);
+}
+/* Submit Button */
+#contactForm button {
+    background: linear-gradient(90deg, #0056b3, #007bff);
+    border: none;
+    font-weight: 600;
+    transition: 0.3s ease-in-out;
+}
+#contactForm button:hover {
+    background: linear-gradient(90deg, #003d80, #005fcc);
+    transform: translateY(-2px);
+}
+/* Success Message Styling */
+#contact-message .alert-success {
+    font-weight: 600;
+    border-radius: 6px;
+    animation: fadeIn 0.4s ease-in-out;
+}
